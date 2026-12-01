@@ -1,5 +1,15 @@
+import { useState } from "react";
+
 function App() {
-  return <h1>PantryPilot</h1>
+  const [status, setStatus] = useState("Loading...")
+
+  return (
+    <div>
+      <h1>PantryPilot</h1>
+      <p>Status: {status}</p>
+      <button onClick={() => setStatus("Healthy")}>Check</button>
+    </div>
+  )
 }
 
 export default App
